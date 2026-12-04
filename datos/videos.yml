@@ -1,0 +1,6 @@
+# Vídeos de YouTube (@PROBmfyr). Se insertan en los textos con {{YT:id}}.
+# La miniatura debe estar en /assets/img/yt-<id>.jpg
+videos:
+  - { id: dbpD8VvGoKw, titulo: "PROB Medicina Física y Rehabilitación en Palma", descripcion: "Te presentamos el centro, el equipo y cómo trabajamos: médica rehabilitadora y fisioterapeuta bajo el mismo techo.", fecha: "2026-10-09T02:31:49-07:00", duracion: PT3M23S, vertical: false }
+  - { id: oribDKXY2gc, titulo: "La Medicina Física y Rehabilitación, la especialidad de la esperanza", descripcion: "Cómo entendemos en PROB la Medicina Física y Rehabilitación.", fecha: "2026-10-26T11:09:37-07:00", duracion: PT1M41S, vertical: true }
+  - { id: yyJGI_I8vCk, titulo: "Rehabilitación de accidente de moto", descripcion: "El proceso real de rehabilitación tras un accidente de moto y del informe médico para la tarjeta de discapacidad.", fecha: "2026-10-06T01:57:25-07:00", duracion: PT1M27S, vertical: true }

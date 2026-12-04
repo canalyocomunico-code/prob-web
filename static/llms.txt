@@ -1,0 +1,127 @@
+# PROB Medicina Física y Rehabilitación
+
+> Centro privado de Medicina Física y Rehabilitación en Palma (Mallorca). Médica rehabilitadora y fisioterapeuta trabajan en el mismo centro: diagnóstico con ecografía musculoesquelética en consulta, infiltraciones ecoguiadas y rehabilitación coordinada. También psicología, logopedia, podología y atención a domicilio en Palma y Calvià.
+
+- Dirección: Carrer del Pare Cerdà, 16, 07014 Palma, Illes Balears (España)
+- Teléfono y WhatsApp: +34 602 62 87 55
+- Horario: lunes a viernes de 9:00 a 16:00 y de 17:30 a 21:00; sábados de 9:00 a 14:00; domingo cerrado
+- Centro privado: no trabaja con mutuas ni aseguradoras. No hace falta volante.
+- Valoración en Google: 5,0 sobre 5 (67 reseñas, octubre de 2026)
+
+## Equipo
+
+Fundadores:
+
+- Dra. Mariana Pacheco (Mariana Belén Pacheco Betancourt, colegiada nº 070853159): cofundadora y directora médica, médica especialista en Medicina Física y Rehabilitación, más de 15 años de experiencia. Ecografía musculoesquelética, infiltraciones ecoguiadas y diseño del plan de rehabilitación.
+- Luis Alberto León (Luis Alberto León Maita, colegiado nº 1617): cofundador, fisioterapeuta, más de 15 años de experiencia. Fisioterapia neurológica, pediátrica, ejercicio terapéutico y rehabilitación postquirúrgica.
+
+Colabora:
+
+- María del Diego Barquín (colegiada nº B-02763): psicóloga colaboradora. Dolor crónico, adaptación tras lesión o enfermedad neurológica, apoyo a familias.
+
+## Servicios y precios orientativos (precio mínimo; el exacto se confirma antes de cada tratamiento)
+
+- [Consulta de médico rehabilitador](https://probrehabilitacion.com/medico-rehabilitador-palma/): {{P:consulta}}
+- [Consulta + ecografía musculoesquelética](https://probrehabilitacion.com/ecografia-musculoesqueletica-palma/): {{P:ecografia}}
+- [Infiltraciones ecoguiadas](https://probrehabilitacion.com/infiltraciones-ecoguiadas-palma/) (corticoide, ácido hialurónico, plasma rico en plaquetas): {{P:infiltracion}}
+- [Fisioterapia](https://probrehabilitacion.com/fisioterapia-palma/): {{P:fisioterapia}} por sesión
+- [Rehabilitación neurológica](https://probrehabilitacion.com/rehabilitacion-neurologica-palma/) (ictus, Parkinson, esclerosis múltiple, lesión medular): valoración médica {{P:consulta}}, fisioterapia {{P:fisioterapia}}
+- [Fisioterapia pediátrica](https://probrehabilitacion.com/fisioterapia-pediatrica-palma/): {{P:fisioterapia}} por sesión
+- [Logopedia](https://probrehabilitacion.com/logopedia-palma/): {{P:logopedia}} por sesión
+- [Psicología](https://probrehabilitacion.com/psicologia-palma/): {{P:psicologia}} por sesión
+- [Informes médicos y para discapacidad](https://probrehabilitacion.com/informes-medicos-discapacidad-palma/): {{P:informe}}
+- [Rehabilitación preoperatoria](https://probrehabilitacion.com/rehabilitacion-preoperatoria-palma/): valoración {{P:consulta}}
+- [Podología](https://probrehabilitacion.com/podologia-palma/): pie, pisada, plantillas, uñas y piel
+- [Rehabilitación a domicilio en Palma y Calvià](https://probrehabilitacion.com/rehabilitacion-a-domicilio-palma-calvia/): médica {{P:domicilio_medico}}, fisioterapia {{P:domicilio_fisio}}
+- [Readaptación y optimización deportiva](https://probrehabilitacion.com/readaptacion-deportiva-palma/)
+- [Peritaje médico y valoración del daño corporal](https://probrehabilitacion.com/peritaje-medico-valoracion-dano-corporal/)
+
+## Para profesionales
+
+- [Cómo derivar un paciente](https://probrehabilitacion.com/derivar-pacientes/): contacto por teléfono o WhatsApp, valoración médica y envío de informe al médico que deriva.
+
+## Lesiones y enfermedades (consulta médica {{P:consulta}})
+
+### Columna vertebral
+
+- [Dolor cervical](https://probrehabilitacion.com/patologias/dolor-cervical/)
+- [Dolor dorsal](https://probrehabilitacion.com/patologias/dolor-dorsal/)
+- [Dolor lumbar y lumbociatalgia](https://probrehabilitacion.com/patologias/lumbalgia-hernia-discal/)
+
+### Dolor y enfermedades articulares
+
+- [Dolor y rigidez articular](https://probrehabilitacion.com/patologias/dolor-rigidez-articular/)
+- [Artrosis](https://probrehabilitacion.com/patologias/artrosis/)
+- [Artrosis de rodilla](https://probrehabilitacion.com/patologias/artrosis-de-rodilla/)
+- [Codo de tenista y golfista](https://probrehabilitacion.com/patologias/codo-de-tenista-y-golfista/)
+- [Túnel carpiano](https://probrehabilitacion.com/patologias/tunel-carpiano/)
+- [Hombro doloroso](https://probrehabilitacion.com/patologias/hombro-doloroso-manguito-rotador/)
+- [Tendinopatías](https://probrehabilitacion.com/patologias/tendinopatias/)
+
+### Neurológica y nervios periféricos
+
+- [Neurorrehabilitación](https://probrehabilitacion.com/rehabilitacion-neurologica-palma/)
+- [Ictus](https://probrehabilitacion.com/patologias/ictus/)
+- [Parkinson](https://probrehabilitacion.com/patologias/parkinson/)
+- [Neuropatías](https://probrehabilitacion.com/patologias/neuropatias/)
+- [Neuralgias](https://probrehabilitacion.com/patologias/neuralgias/)
+- [Plexo braquial](https://probrehabilitacion.com/patologias/lesion-plexo-braquial/)
+
+### Deportiva, traumatológica y postoperatoria
+
+- [Lesiones deportivas y desgarros](https://probrehabilitacion.com/patologias/lesiones-deportivas-desgarros-musculares/)
+- [Fracturas](https://probrehabilitacion.com/patologias/rehabilitacion-tras-fractura/)
+- [Esguince de tobillo](https://probrehabilitacion.com/patologias/esguince-de-tobillo/)
+- [Esguince de rodilla](https://probrehabilitacion.com/patologias/esguince-de-rodilla/)
+- [Esguince de muñeca](https://probrehabilitacion.com/patologias/esguince-de-muneca/)
+- [Ligamento cruzado](https://probrehabilitacion.com/patologias/ligamento-cruzado/)
+- [Prótesis de rodilla o cadera](https://probrehabilitacion.com/patologias/protesis-rodilla-cadera/)
+- [Preoperatoria](https://probrehabilitacion.com/rehabilitacion-preoperatoria-palma/)
+- [Postoperatoria](https://probrehabilitacion.com/rehabilitacion-traumatologica-postquirurgica/)
+
+### Dolor crónico y enfermedades complejas
+
+- [Fibromialgia](https://probrehabilitacion.com/patologias/fibromialgia/)
+- [Enfermedades autoinmunes](https://probrehabilitacion.com/patologias/enfermedades-autoinmunes/)
+- [Enfermedades raras](https://probrehabilitacion.com/patologias/enfermedades-raras/)
+
+### Movilidad y autonomía
+
+- [Tras un encamamiento prolongado](https://probrehabilitacion.com/patologias/perdida-de-movilidad-encamamiento/)
+- [Prevención de caídas](https://probrehabilitacion.com/prevencion-de-caidas-palma/)
+
+### Infantil y juvenil
+
+- [Retraso psicomotor](https://probrehabilitacion.com/patologias/retraso-desarrollo-psicomotor/)
+- [Enfermedad de Sever](https://probrehabilitacion.com/patologias/enfermedad-de-sever/)
+- [Osgood-Schlatter](https://probrehabilitacion.com/patologias/enfermedad-de-osgood-schlatter/)
+
+### Mandíbula
+
+- [Bruxismo y ATM](https://probrehabilitacion.com/patologias/bruxismo-atm/)
+
+### Valoración y prevención
+
+- [Capacidad funcional](https://probrehabilitacion.com/valoracion-capacidad-funcional-palma/)
+- [Lesiones deportivas](https://probrehabilitacion.com/prevencion-lesiones-deportivas-palma/)
+- [Lesiones laborales](https://probrehabilitacion.com/prevencion-lesiones-laborales-palma/)
+
+## Más información
+
+- [Precios](https://probrehabilitacion.com/precios/)
+- [Primera visita](https://probrehabilitacion.com/primera-visita/)
+- [Preguntas frecuentes](https://probrehabilitacion.com/preguntas-frecuentes/)
+- [El centro y cómo llegar](https://probrehabilitacion.com/centro/)
+- [Contacto](https://probrehabilitacion.com/contacto/)
+## Consejos (también en vídeo en Instagram @probmfyr)
+
+- [¿Médico rehabilitador o fisioterapeuta?](https://probrehabilitacion.com/consejos/medico-rehabilitador-o-fisioterapeuta/)
+- ["Es solo una contractura": cuándo mirar más allá](https://probrehabilitacion.com/consejos/solo-una-contractura/)
+- [Codo de pádel](https://probrehabilitacion.com/consejos/codo-de-padel/)
+- [Senderismo y dolor de rodilla al bajar](https://probrehabilitacion.com/consejos/senderismo-dolor-rodilla-bajada/)
+- ["Si duele, reposo total": mito](https://probrehabilitacion.com/consejos/reposo-total-mito/)
+- [¿Frío o calor para el dolor?](https://probrehabilitacion.com/consejos/frio-o-calor/)
+- ["Si cruje, se ha colocado": mito](https://probrehabilitacion.com/consejos/crujido-articulaciones/)
+- [Pausa activa en la oficina](https://probrehabilitacion.com/consejos/pausa-activa-oficina/)
+- [Cuidar a un familiar tras un ictus](https://probrehabilitacion.com/consejos/cuidar-familiar-ictus/)
+- [Lo que ve el ecógrafo](https://probrehabilitacion.com/consejos/que-ve-el-ecografo/)

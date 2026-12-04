@@ -1,0 +1,21 @@
+# Tarjetas de servicio que aparecen en «Servicios relacionados» y en los índices.
+tarjetas:
+  - { slug: medico-rehabilitador-palma, titulo: "Médico rehabilitador", texto: "Valoración, diagnóstico y plan de tratamiento.", imagen: consulta-medica }
+  - { slug: ecografia-musculoesqueletica-palma, titulo: "Consulta + ecografía", texto: "Diagnóstico con imagen en la misma visita.", imagen: ecografia-paciente }
+  - { slug: infiltraciones-ecoguiadas-palma, titulo: "Infiltraciones ecoguiadas", texto: "Corticoide, hialurónico o PRP con precisión ecográfica.", imagen: infiltracion-ecoguiada }
+  - { slug: fisioterapia-palma, titulo: "Fisioterapia", texto: "Tratamiento individual coordinado con la médica.", imagen: fisioterapia }
+  - { slug: rehabilitacion-neurologica-palma, titulo: "Rehabilitación neurológica", texto: "Ictus, Parkinson, esclerosis múltiple, lesión medular.", imagen: rehabilitacion-neurologica }
+  - { slug: rehabilitacion-traumatologica-postquirurgica, titulo: "Rehabilitación postquirúrgica", texto: "Tras fracturas, ligamentos o cirugía ortopédica.", imagen: rehabilitacion-suelo }
+  - { slug: readaptacion-deportiva-palma, titulo: "Readaptación deportiva", texto: "Vuelta al deporte con criterios objetivos.", imagen: readaptacion }
+  - { slug: fisioterapia-pediatrica-palma, titulo: "Fisioterapia pediátrica", texto: "Neurodesarrollo y alteraciones motoras en la infancia.", imagen: fisioterapia-pediatrica }
+  - { slug: logopedia-palma, titulo: "Logopedia", texto: "Habla, voz, lenguaje y deglución.", imagen: sala-rehabilitacion }
+  - { slug: rehabilitacion-preoperatoria-palma, titulo: "Rehabilitación preoperatoria", texto: "Llegar a la cirugía en las mejores condiciones.", imagen: fuerza }
+  - { slug: informes-medicos-discapacidad-palma, titulo: "Informes médicos", texto: "Resumen clínico e informe para valorar la discapacidad.", imagen: informe-medico }
+  - { slug: prevencion-de-caidas-palma, titulo: "Prevención de caídas", texto: "Valoración funcional y equilibrio en mayores.", imagen: equilibrio }
+  - { slug: prevencion-lesiones-deportivas-palma, titulo: "Prevención de lesiones deportivas", texto: "Entrenar mejor y lesionarte menos.", imagen: readaptacion-fuerza }
+  - { slug: prevencion-lesiones-laborales-palma, titulo: "Prevención de lesiones laborales", texto: "Optimización funcional para tu trabajo.", imagen: hombro-ejercicio }
+  - { slug: valoracion-capacidad-funcional-palma, titulo: "Valoración de la capacidad funcional", texto: "Qué puedes hacer hoy y qué puedes mejorar.", imagen: consulta-paciente }
+  - { slug: podologia-palma, titulo: "Podología", texto: "Pie, pisada, plantillas, uñas y piel.", imagen: pie }
+  - { slug: psicologia-palma, titulo: "Psicología", texto: "Dolor crónico y adaptación tras una lesión.", imagen: psicologia }
+  - { slug: peritaje-medico-valoracion-dano-corporal, titulo: "Peritaje médico", texto: "Valoración del daño corporal e informe pericial.", imagen: informe-medico }
+  - { slug: rehabilitacion-a-domicilio-palma-calvia, titulo: "Rehabilitación a domicilio", texto: "Médica y fisioterapia en casa, en Palma y Calvià.", imagen: marcha }

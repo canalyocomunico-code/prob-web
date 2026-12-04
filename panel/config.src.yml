@@ -1,0 +1,186 @@
+# Panel de contenido (Decap CMS). Documentación: https://decapcms.org/docs/
+backend:
+  name: github
+  repo: CAMBIAR-ORGANIZACION/prob-web   # ← organización/repositorio en GitHub
+  branch: main
+  commit_messages:
+    create: "Crear {{collection}} «{{slug}}»"
+    update: "Actualizar {{collection}} «{{slug}}»"
+    delete: "Eliminar {{collection}} «{{slug}}»"
+    uploadMedia: "Subir imagen {{path}}"
+    deleteMedia: "Eliminar imagen {{path}}"
+
+# Para probar el panel en local: «npm run cms» y abrir http://localhost:8080/admin/
+local_backend: true
+
+locale: es
+site_url: https://probrehabilitacion.com
+display_url: https://probrehabilitacion.com
+logo_url: /assets/logo.svg
+media_folder: static/assets/img
+public_folder: /assets/img
+slug: { encoding: ascii, clean_accents: true }
+
+# ---------------------------------------------------------------- campos comunes
+x-seo: &seo
+  - { label: "Título SEO (máx. 65 caracteres)", name: title, widget: string }
+  - { label: "Descripción SEO (unos 155 caracteres)", name: description, widget: text }
+  - { label: "Dirección (URL), p. ej. /patologias/dolor-cervical/", name: path, widget: string, pattern: ['^/([a-z0-9-]+/)*$', "Empieza y acaba en / y solo minúsculas, números y guiones"] }
+  - { label: "Imagen principal", name: image, widget: image, required: false }
+  - { label: "Texto alternativo de la imagen", name: alt, widget: string, required: false }
+  - { label: "Migas (Sección=/url/ ; Página)", name: crumbs, widget: string, required: false }
+  - { label: "Menú activo", name: nav, widget: select, required: false, options: ["servicios", "patologias", "consejos", "equipo", "centro", "precios", "contacto"] }
+  - { label: "Mensaje de WhatsApp precargado", name: wa, widget: string, required: false }
+
+x-ficha: &ficha
+  - { label: "Plantilla", name: layout, widget: select, required: false, options: [{ label: "Ficha estándar (rellena los campos de abajo)", value: condicion }], hint: "Vacío = página con diseño a medida en HTML" }
+  - { label: "Antetítulo", name: eyebrow, widget: string, required: false }
+  - { label: "Título visible (H1)", name: heading, widget: string, required: false }
+  - { label: "Entradilla", name: lead, widget: text, required: false }
+  - { label: "Resumen (lo que citan buscadores e IA)", name: resumen, widget: text, required: false }
+  - { label: "Bloque de precio", name: precio, widget: select, required: false, options: [{ label: "Ocultar", value: "no" }], hint: "Vacío = se muestra «Cómo te atendemos y precio»" }
+  - { label: "Nombre de la consulta médica (catálogo)", name: consulta, widget: string, required: false }
+  - { label: "Mostrar consulta médica", name: medico, widget: select, required: false, options: [{ label: "No", value: "no" }], hint: "Vacío = sí" }
+  - { label: "Mostrar consulta con ecografía", name: eco, widget: select, required: false, options: [{ label: "Sí", value: "yes" }] }
+  - { label: "Nombre de la sesión de fisioterapia (catálogo)", name: sesion, widget: string, required: false }
+  - { label: "Mostrar fisioterapia", name: fisio, widget: select, required: false, options: [{ label: "No", value: "no" }], hint: "Vacío = sí" }
+  - { label: "Servicios relacionados (slugs separados por comas)", name: related, widget: string, required: false }
+  - { label: "Llamada final (Título|Texto)", name: cta, widget: string, required: false }
+
+x-final: &final
+  - label: "Preguntas frecuentes"
+    name: faq
+    widget: list
+    required: false
+    summary: "{{fields.pregunta}}"
+    fields:
+      - { label: "Pregunta", name: pregunta, widget: string }
+      - { label: "Respuesta", name: respuesta, widget: text }
+  - { label: "Revisado por la Dra. Pacheco (fecha)", name: revisado, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Rellenar solo cuando la doctora haya revisado esta página" }
+  - { label: "Tipo de entidad (Google)", name: entity, widget: select, required: false, options: ["MedicalCondition", "MedicalProcedure", "MedicalTherapy", "Service"] }
+  - { label: "Nombre de la entidad", name: entityname, widget: string, required: false }
+  - { label: "Precio para Google (clave de Precios)", name: price, widget: string, required: false }
+  - { label: "Página médica (marca antigua)", name: reviewed, widget: hidden, required: false }
+  - { label: "Datos estructurados propios", name: rawschema, widget: hidden, required: false }
+  - { label: "JSON-LD adicional (avanzado)", name: schema_extra, widget: code, required: false, default_language: json, output_code_only: true }
+  - { label: "Formato del cuerpo", name: formato, widget: select, default: markdown, options: [{ label: "Markdown (## Apartado)", value: markdown }, { label: "HTML (diseño a medida)", value: html }] }
+  - { label: "Ocultar a buscadores", name: noindex, widget: select, required: false, options: [{ label: "Sí", value: "yes" }] }
+  - { label: "Contenido", name: body, widget: markdown, modes: [raw], required: false, hint: "Precios: {{P:consulta}} → «desde 90 €». Vídeo: {{YT:id}}. Markdown: «## Título» abre apartado, «> texto» es un aviso." }
+
+collections:
+  - name: servicios
+    label: Servicios
+    label_singular: Servicio
+    folder: contenido/servicios
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [title, path]
+    fields: [*seo, *ficha, *final]
+
+
+  - name: dolencias
+    label: "Dolencias («¿Qué te pasa?»)"
+    label_singular: Dolencia
+    folder: contenido/dolencias
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [title, path]
+    fields: [*seo, *ficha, *final]
+
+  - name: consejos
+    label: Consejos
+    label_singular: Consejo
+    folder: contenido/consejos
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    summary: "{{title}} · {{date}}"
+    sortable_fields: [title, date]
+    fields:
+      - *seo
+      - { label: "Autor", name: author, widget: select, options: [{ label: "Dra. Mariana Pacheco", value: mariana }, { label: "Luis Alberto León", value: luis }, { label: "Los dos", value: "mariana,luis" }, { label: "Luis y Mariana", value: "luis,mariana" }] }
+      - { label: "Fecha de publicación", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Enlace del reel en Instagram", name: instagram, widget: string, required: false }
+      - *final
+
+  - name: paginas
+    label: Páginas generales
+    label_singular: Página
+    folder: contenido/paginas
+    create: false
+    delete: false
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    summary: "{{title}}"
+    fields: [*seo, *final]
+
+  - name: datos
+    label: Datos del centro
+    files:
+      - name: precios
+        label: Precios (catálogo)
+        file: datos/precios.yml
+        fields:
+          - { label: "Consulta médica", name: consulta, widget: number, value_type: int }
+          - { label: "Consulta con ecografía", name: ecografia, widget: number, value_type: int }
+          - { label: "Infiltración", name: infiltracion, widget: number, value_type: int }
+          - { label: "Informe médico", name: informe, widget: number, value_type: int }
+          - { label: "Sesión de fisioterapia", name: fisioterapia, widget: number, value_type: int }
+          - { label: "Sesión de psicología", name: psicologia, widget: number, value_type: int }
+          - { label: "Sesión de logopedia", name: logopedia, widget: number, value_type: int }
+          - { label: "Consulta médica a domicilio", name: domicilio_medico, widget: number, value_type: int }
+          - { label: "Fisioterapia a domicilio", name: domicilio_fisio, widget: number, value_type: int }
+      - name: tarjetas
+        label: Tarjetas de servicio
+        file: datos/tarjetas.yml
+        fields:
+          - label: Tarjetas
+            name: tarjetas
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Slug (dirección sin barras)", name: slug, widget: string }
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Texto", name: texto, widget: string }
+              - { label: "Imagen (nombre sin .jpg)", name: imagen, widget: string }
+      - name: videos
+        label: Vídeos de YouTube
+        file: datos/videos.yml
+        fields:
+          - label: Vídeos
+            name: videos
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "ID de YouTube", name: id, widget: string }
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Descripción", name: descripcion, widget: text }
+              - { label: "Fecha de publicación (ISO)", name: fecha, widget: string }
+              - { label: "Duración (ISO, p. ej. PT1M41S)", name: duracion, widget: string }
+              - { label: "Vertical (short)", name: vertical, widget: boolean, required: false }
+      - name: areas
+        label: Áreas de atención
+        file: datos/areas.yml
+        fields:
+          - label: Áreas
+            name: areas
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "ID", name: id, widget: string }
+              - { label: "Título", name: titulo, widget: string }
+              - label: Enlaces
+                name: enlaces
+                widget: list
+                summary: "{{fields.texto}}"
+                fields:
+                  - { label: "Texto", name: texto, widget: string }
+                  - { label: "URL", name: url, widget: string }

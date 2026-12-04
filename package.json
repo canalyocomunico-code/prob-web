@@ -1,0 +1,17 @@
+{
+  "name": "prob-web",
+  "private": true,
+  "type": "module",
+  "description": "Web de PROB Medicina Física y Rehabilitación (Palma) · generador estático + Decap CMS",
+  "scripts": {
+    "build": "node build.mjs",
+    "cms": "npx decap-server"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.2",
+    "marked": "^15.0.12"
+  }
+}

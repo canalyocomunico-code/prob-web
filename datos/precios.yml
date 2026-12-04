@@ -1,0 +1,11 @@
+# Precios mínimos del catálogo 2026. En la web se muestran siempre como «desde X €».
+# En los textos se usan como {{P:clave}} («desde 90 €») o {{PD:clave}} («Desde 90 €»).
+consulta: 90
+ecografia: 130
+infiltracion: 150
+informe: 150
+fisioterapia: 60
+psicologia: 70
+logopedia: 50
+domicilio_medico: 200
+domicilio_fisio: 120

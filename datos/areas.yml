@@ -1,0 +1,103 @@
+# Áreas de atención del catálogo (home, Servicios y «¿Qué te pasa?»)
+areas:
+  - id: columna
+    titulo: Columna vertebral
+    enlaces:
+      - texto: Dolor cervical
+        url: /patologias/dolor-cervical/
+      - texto: Dolor dorsal
+        url: /patologias/dolor-dorsal/
+      - texto: Dolor lumbar y lumbociatalgia
+        url: /patologias/lumbalgia-hernia-discal/
+  - id: articulaciones
+    titulo: Dolor y enfermedades articulares
+    enlaces:
+      - texto: Dolor y rigidez articular
+        url: /patologias/dolor-rigidez-articular/
+      - texto: Artrosis
+        url: /patologias/artrosis/
+      - texto: Artrosis de rodilla
+        url: /patologias/artrosis-de-rodilla/
+      - texto: Codo de tenista y golfista
+        url: /patologias/codo-de-tenista-y-golfista/
+      - texto: Túnel carpiano
+        url: /patologias/tunel-carpiano/
+      - texto: Hombro doloroso
+        url: /patologias/hombro-doloroso-manguito-rotador/
+      - texto: Tendinopatías
+        url: /patologias/tendinopatias/
+  - id: neurologia
+    titulo: Neurológica y nervios periféricos
+    enlaces:
+      - texto: Neurorrehabilitación
+        url: /rehabilitacion-neurologica-palma/
+      - texto: Ictus
+        url: /patologias/ictus/
+      - texto: Parkinson
+        url: /patologias/parkinson/
+      - texto: Neuropatías
+        url: /patologias/neuropatias/
+      - texto: Neuralgias
+        url: /patologias/neuralgias/
+      - texto: Plexo braquial
+        url: /patologias/lesion-plexo-braquial/
+  - id: deporte
+    titulo: Deportiva, traumatológica y postoperatoria
+    enlaces:
+      - texto: Lesiones deportivas y desgarros
+        url: /patologias/lesiones-deportivas-desgarros-musculares/
+      - texto: Fracturas
+        url: /patologias/rehabilitacion-tras-fractura/
+      - texto: Esguince de tobillo
+        url: /patologias/esguince-de-tobillo/
+      - texto: Esguince de rodilla
+        url: /patologias/esguince-de-rodilla/
+      - texto: Esguince de muñeca
+        url: /patologias/esguince-de-muneca/
+      - texto: Ligamento cruzado
+        url: /patologias/ligamento-cruzado/
+      - texto: Prótesis de rodilla o cadera
+        url: /patologias/protesis-rodilla-cadera/
+      - texto: Preoperatoria
+        url: /rehabilitacion-preoperatoria-palma/
+      - texto: Postoperatoria
+        url: /rehabilitacion-traumatologica-postquirurgica/
+  - id: dolor-cronico
+    titulo: Dolor crónico y enfermedades complejas
+    enlaces:
+      - texto: Fibromialgia
+        url: /patologias/fibromialgia/
+      - texto: Enfermedades autoinmunes
+        url: /patologias/enfermedades-autoinmunes/
+      - texto: Enfermedades raras
+        url: /patologias/enfermedades-raras/
+  - id: movilidad
+    titulo: Movilidad y autonomía
+    enlaces:
+      - texto: Tras un encamamiento prolongado
+        url: /patologias/perdida-de-movilidad-encamamiento/
+      - texto: Prevención de caídas
+        url: /prevencion-de-caidas-palma/
+  - id: infancia
+    titulo: Infantil y juvenil
+    enlaces:
+      - texto: Retraso psicomotor
+        url: /patologias/retraso-desarrollo-psicomotor/
+      - texto: Enfermedad de Sever
+        url: /patologias/enfermedad-de-sever/
+      - texto: Osgood-Schlatter
+        url: /patologias/enfermedad-de-osgood-schlatter/
+  - id: mandibula
+    titulo: Mandíbula
+    enlaces:
+      - texto: Bruxismo y ATM
+        url: /patologias/bruxismo-atm/
+  - id: prevencion
+    titulo: Valoración y prevención
+    enlaces:
+      - texto: Capacidad funcional
+        url: /valoracion-capacidad-funcional-palma/
+      - texto: Lesiones deportivas
+        url: /prevencion-lesiones-deportivas-palma/
+      - texto: Lesiones laborales
+        url: /prevencion-lesiones-laborales-palma/

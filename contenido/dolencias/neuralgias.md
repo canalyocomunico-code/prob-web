@@ -1,4 +1,5 @@
 ---
+nombre: "Neuralgias"
 title: "Neuralgias: diagnóstico y tratamiento en Palma | PROB"
 description: "Dolor de origen nervioso: descargas, quemazón o pinchazos. Valoración por médica rehabilitadora y fisioterapia en Palma. Consulta {{P:consulta}}."
 path: /patologias/neuralgias/

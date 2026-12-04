@@ -1,4 +1,5 @@
 ---
+nombre: "Opiniones"
 title: Opiniones de pacientes · 5,0 en Google | PROB Palma
 description: "Opiniones de pacientes de PROB Medicina Física y Rehabilitación en Palma: valoración de 5,0 sobre 5 en Google con 67 reseñas."
 path: /opiniones/

@@ -1,4 +1,5 @@
 ---
+nombre: "Codo de tenista y codo de golfista"
 title: Codo de tenista y de golfista en Palma | PROB
 description: "Epicondilitis y epitrocleitis en Palma: diferencias, diagnóstico con ecografía y tratamiento con ejercicio y fisioterapia. Consulta {{P:consulta}}."
 path: /patologias/codo-de-tenista-y-golfista/

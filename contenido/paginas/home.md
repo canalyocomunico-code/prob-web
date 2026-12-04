@@ -1,4 +1,5 @@
 ---
+nombre: "Inicio"
 title: Médico rehabilitador y fisioterapia en Palma | PROB
 description: "Centro de Medicina Física y Rehabilitación en Palma. Médica rehabilitadora y fisioterapeuta en el mismo centro: ecografía en consulta, infiltraciones ecoguiadas, rehabilitación neurológica y deportiva. Cita: 602 62 87 55."
 path: /

@@ -1,4 +1,5 @@
 ---
+nombre: "Codo de pádel"
 title: "Codo de pádel: causas, síntomas y tratamiento | PROB Palma"
 description: "Dolor en la parte externa del codo al jugar al pádel: por qué aparece (técnica, pala, carga), cómo se trata con ejercicio progresivo y cuándo conviene una ecografía. Desde Palma."
 path: /consejos/codo-de-padel/

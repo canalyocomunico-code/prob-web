@@ -1,4 +1,5 @@
 ---
+nombre: "Fibromialgia"
 title: "Fibromialgia: rehabilitación en Palma | PROB"
 description: "Fibromialgia en Palma: consulta con médica rehabilitadora, ejercicio adaptado, fisioterapia y psicología en el mismo equipo. Consulta {{P:consulta}}."
 path: /patologias/fibromialgia/

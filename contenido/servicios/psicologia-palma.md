@@ -1,4 +1,5 @@
 ---
+nombre: "Psicología"
 title: Psicología en Palma · Dolor crónico y rehabilitación | PROB
 description: "Psicología con María del Diego Barquín en Palma, integrada en la rehabilitación: dolor crónico, adaptación tras una lesión o enfermedad neurológica y bienestar emocional. Sesión {{P:psicologia}}."
 path: /psicologia-palma/

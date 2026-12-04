@@ -1,4 +1,5 @@
 ---
+nombre: "Dra. Mariana Pacheco"
 title: Dra. Mariana Pacheco · Médica rehabilitadora en Palma | PROB
 description: La Dra. Mariana Pacheco es especialista en Medicina Física y Rehabilitación en Palma, con más de 15 años de experiencia. Ecografía musculoesquelética, infiltraciones ecoguiadas, neurorrehabilitación y valoración del daño corporal.
 path: /equipo/dra-mariana-pacheco/

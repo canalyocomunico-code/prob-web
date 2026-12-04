@@ -1,4 +1,5 @@
 ---
+nombre: "Dolor y rigidez articular"
 title: Dolor y rigidez articular en Palma | PROB
 description: "Articulaciones que duelen o no se mueven bien: diagnóstico con ecografía, médica rehabilitadora y fisioterapia en Palma. Consulta {{P:consulta}}."
 path: /patologias/dolor-rigidez-articular/

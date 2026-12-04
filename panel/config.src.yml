@@ -23,6 +23,7 @@ slug: { encoding: ascii, clean_accents: true }
 
 # ---------------------------------------------------------------- campos comunes
 x-seo: &seo
+  - { label: "Nombre en el panel (no se publica)", name: nombre, widget: string, hint: "Solo sirve para encontrar la página en este listado" }
   - { label: "Título SEO (máx. 65 caracteres)", name: title, widget: string }
   - { label: "Descripción SEO (unos 155 caracteres)", name: description, widget: text }
   - { label: "Dirección (URL), p. ej. /patologias/dolor-cervical/", name: path, widget: string, pattern: ['^/([a-z0-9-]+/)*$', "Empieza y acaba en / y solo minúsculas, números y guiones"] }
@@ -76,8 +77,8 @@ collections:
     extension: md
     format: frontmatter
     identifier_field: title
-    summary: "{{title}}"
-    sortable_fields: [title, path]
+    summary: "{{nombre}}"
+    sortable_fields: [nombre, path]
     fields: [*seo, *ficha, *final]
 
 
@@ -89,8 +90,8 @@ collections:
     extension: md
     format: frontmatter
     identifier_field: title
-    summary: "{{title}}"
-    sortable_fields: [title, path]
+    summary: "{{nombre}}"
+    sortable_fields: [nombre, path]
     fields: [*seo, *ficha, *final]
 
   - name: consejos
@@ -101,8 +102,8 @@ collections:
     extension: md
     format: frontmatter
     identifier_field: title
-    summary: "{{title}} · {{date}}"
-    sortable_fields: [title, date]
+    summary: "{{nombre}} · {{date}}"
+    sortable_fields: [nombre, date]
     fields:
       - *seo
       - { label: "Autor", name: author, widget: select, options: [{ label: "Dra. Mariana Pacheco", value: mariana }, { label: "Luis Alberto León", value: luis }, { label: "Los dos", value: "mariana,luis" }, { label: "Luis y Mariana", value: "luis,mariana" }] }
@@ -119,7 +120,7 @@ collections:
     extension: md
     format: frontmatter
     identifier_field: title
-    summary: "{{title}}"
+    summary: "{{nombre}}"
     fields: [*seo, *final]
 
   - name: datos

@@ -1,4 +1,5 @@
 ---
+nombre: "Servicios"
 title: Servicios de rehabilitación y fisioterapia en Palma | PROB
 description: "Todos los servicios de PROB en Palma: médico rehabilitador, ecografía, infiltraciones ecoguiadas, fisioterapia, rehabilitación neurológica, logopedia, psicología, podología, peritaje y domicilio."
 path: /servicios/

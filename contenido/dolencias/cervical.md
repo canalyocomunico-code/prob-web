@@ -1,4 +1,5 @@
 ---
+nombre: "Dolor cervical"
 title: "Dolor cervical en Palma: médico y fisioterapia | PROB"
 description: "Dolor de cuello en Palma: valoración por médica rehabilitadora y fisioterapia con ejercicio. Cuándo consultar, signos de alarma y tratamiento. Consulta {{P:consulta}}."
 path: /patologias/dolor-cervical/

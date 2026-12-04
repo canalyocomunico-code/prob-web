@@ -1,4 +1,5 @@
 ---
+nombre: "Lumbalgia y hernia discal"
 title: Dolor lumbar, lumbociatalgia y hernia discal | PROB Palma
 description: "Tratamiento del dolor lumbar, la ciática y la hernia discal en Palma: valoración por médica rehabilitadora, estudio del nervio cuando hace falta y fisioterapia con ejercicio."
 path: /patologias/lumbalgia-hernia-discal/

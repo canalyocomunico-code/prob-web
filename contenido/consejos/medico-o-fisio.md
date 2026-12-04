@@ -1,4 +1,5 @@
 ---
+nombre: "¿Médico o fisio?"
 title: ¿Médico rehabilitador o fisio? Cuándo ir a cada uno | PROB
 description: "Me duele la espalda: ¿voy al médico rehabilitador o al fisio? Te explicamos qué hace cada uno, cuándo conviene empezar por la consulta médica y por qué en PROB no tienes que elegir."
 path: /consejos/medico-rehabilitador-o-fisioterapeuta/

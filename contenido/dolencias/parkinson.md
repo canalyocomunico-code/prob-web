@@ -1,4 +1,5 @@
 ---
+nombre: "Parkinson"
 title: Rehabilitación en el Parkinson en Palma | PROB
 description: "Rehabilitación para personas con Parkinson en Palma: marcha, equilibrio, prevención de caídas, voz y deglución. Médica rehabilitadora, fisioterapia neurológica y logopedia."
 path: /patologias/parkinson/

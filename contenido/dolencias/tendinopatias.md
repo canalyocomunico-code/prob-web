@@ -1,4 +1,5 @@
 ---
+nombre: "Tendinopatías"
 title: "Tendinopatías: epicondilitis, Aquiles y rotuliano en Palma | PROB"
 description: "Tratamiento de tendinopatías en Palma: codo de tenista, tendón de Aquiles, tendón rotuliano y De Quervain. Ecografía en consulta, ejercicio terapéutico e infiltración ecoguiada cuando está indicada."
 path: /patologias/tendinopatias/

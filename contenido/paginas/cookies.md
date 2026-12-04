@@ -1,4 +1,5 @@
 ---
+nombre: "Política de cookies"
 title: Política de cookies | PROB Medicina Física y Rehabilitación
 description: Política de cookies de probrehabilitacion.com.
 path: /cookies/

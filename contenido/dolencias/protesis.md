@@ -1,4 +1,5 @@
 ---
+nombre: "Prótesis de rodilla o cadera"
 title: Rehabilitación tras prótesis de rodilla o cadera en Palma | PROB
 description: Rehabilitación después de una prótesis de rodilla o de cadera en Palma, en el centro o a domicilio. Movilidad, fuerza, marcha y vuelta a la vida diaria con médica rehabilitadora y fisioterapeuta.
 path: /patologias/protesis-rodilla-cadera/

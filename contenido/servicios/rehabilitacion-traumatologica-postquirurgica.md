@@ -1,4 +1,5 @@
 ---
+nombre: "Rehabilitación traumatológica y postquirúrgica"
 title: Rehabilitación postoperatoria y traumatológica en Palma | PROB
 description: Rehabilitación tras fracturas, lesiones de ligamento, prótesis de rodilla o cadera y cirugía de hombro en Palma. Médica rehabilitadora y fisioterapeuta coordinados. Sesión {{P:fisioterapia}}.
 path: /rehabilitacion-traumatologica-postquirurgica/

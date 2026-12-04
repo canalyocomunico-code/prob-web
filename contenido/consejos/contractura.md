@@ -1,4 +1,5 @@
 ---
+nombre: "¿Solo una contractura?"
 title: "\"Es solo una contractura\": cuándo mirar más allá | PROB"
 description: A veces el dolor es solo una contractura. Pero si no mejora en unas semanas, conviene valorar si hay un tendón, una articulación o un nervio implicados. Por eso valoramos antes de tratar.
 path: /consejos/solo-una-contractura/

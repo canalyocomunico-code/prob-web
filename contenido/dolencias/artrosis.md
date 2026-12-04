@@ -1,4 +1,5 @@
 ---
+nombre: "Artrosis"
 title: "Artrosis: tratamiento en Palma | PROB"
 description: "Tratamiento de la artrosis de rodilla, cadera, mano, hombro o columna en Palma: ejercicio, fisioterapia e infiltraciones valoradas por médica rehabilitadora."
 path: /patologias/artrosis/

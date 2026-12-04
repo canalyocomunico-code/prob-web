@@ -1,4 +1,5 @@
 ---
+nombre: "¿Qué te pasa?"
 title: ¿Qué te pasa? Lesiones y patologías que tratamos | PROB Palma
 description: Dolor cervical, dorsal y lumbar, artrosis, lesiones deportivas, fracturas, ictus, neuropatías, fibromialgia, rehabilitación infantil y más. Nueve áreas de atención en PROB, Palma.
 path: /patologias/

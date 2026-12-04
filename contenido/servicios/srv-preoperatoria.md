@@ -1,4 +1,5 @@
 ---
+nombre: "Rehabilitación preoperatoria"
 title: Rehabilitación preoperatoria en Palma | PROB
 description: "Prepararte antes de una prótesis, un ligamento cruzado u otra cirugía: valoración por médica rehabilitadora y fisioterapia en Palma. {{PD:consulta}}."
 path: /rehabilitacion-preoperatoria-palma/

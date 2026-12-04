@@ -1,4 +1,5 @@
 ---
+nombre: "Para médicos"
 title: Derivar pacientes a médico rehabilitador en Palma | PROB
 description: "Para médicos y profesionales sanitarios: cómo derivar pacientes a PROB en Palma. Interlocutor médico, ecografía e intervencionismo ecoguiado en consulta, e informe al médico derivador."
 path: /derivar-pacientes/

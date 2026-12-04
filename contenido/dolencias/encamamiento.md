@@ -1,4 +1,5 @@
 ---
+nombre: "Recuperarse tras un encamamiento prolongado"
 title: Rehabilitación tras encamamiento prolongado, Palma | PROB
 description: Recuperar fuerza, marcha y autonomía tras un ingreso o un encamamiento prolongado. Médica rehabilitadora y fisioterapia en Palma, también a domicilio.
 path: /patologias/perdida-de-movilidad-encamamiento/

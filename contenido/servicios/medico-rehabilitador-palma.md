@@ -1,4 +1,5 @@
 ---
+nombre: "Médico rehabilitador"
 title: Médico rehabilitador en Palma · Consulta {{P:consulta}} | PROB
 description: Consulta con la Dra. Mariana Pacheco, especialista en Medicina Física y Rehabilitación en Palma. Diagnóstico, ecografía en consulta y plan de tratamiento coordinado con fisioterapia. {{PD:consulta}}.
 path: /medico-rehabilitador-palma/

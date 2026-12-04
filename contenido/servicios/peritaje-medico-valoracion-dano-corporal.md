@@ -1,4 +1,5 @@
 ---
+nombre: "Peritaje médico y daño corporal"
 title: Peritaje médico y valoración del daño corporal en Palma | PROB
 description: Valoración del daño corporal e informe pericial por médica especialista en Medicina Física y Rehabilitación en Palma, tras accidente de tráfico, laboral o deportivo. Para particulares y abogados.
 path: /peritaje-medico-valoracion-dano-corporal/

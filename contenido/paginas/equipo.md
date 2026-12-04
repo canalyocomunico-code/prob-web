@@ -1,4 +1,5 @@
 ---
+nombre: "Equipo"
 title: Equipo de PROB · Rehabilitación y fisioterapia en Palma
 description: "Conoce al equipo de PROB en Palma: sus fundadores, la Dra. Mariana Pacheco, médica rehabilitadora, y Luis Alberto León, fisioterapeuta, y los profesionales que colaboran con ellos."
 path: /equipo/

@@ -1,4 +1,5 @@
 ---
+nombre: "Contacto"
 title: Contacto y cita · PROB Rehabilitación Palma · 602 62 87 55
 description: Pide cita en PROB, Carrer del Pare Cerdà 16, Palma. WhatsApp y teléfono 602 62 87 55. Lunes a viernes 9:00–16:00 y 17:30–21:00, sábados 9:00–14:00.
 path: /contacto/

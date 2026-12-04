@@ -1,4 +1,5 @@
 ---
+nombre: "Consejos"
 title: Consejos de salud y rehabilitación | PROB Palma
 description: "Consejos de la médica rehabilitadora y el fisioterapeuta de PROB: mitos sobre el dolor, lesiones deportivas como el codo de pádel, ejercicios para la oficina y guías para familias. También en vídeo en Instagram."
 path: /consejos/

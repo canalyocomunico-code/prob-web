@@ -1,4 +1,5 @@
 ---
+nombre: "Senderismo y rodillas"
 title: "Dolor de rodilla al bajar en senderismo: 3 claves | PROB Palma"
 description: ¿Te duelen las rodillas al bajar en la Serra de Tramuntana? Bajar exige más a la rodilla que subir. Tres claves para cuidarlas y cuándo conviene consultar.
 path: /consejos/senderismo-dolor-rodilla-bajada/

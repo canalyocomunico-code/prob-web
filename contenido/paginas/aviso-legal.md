@@ -1,4 +1,5 @@
 ---
+nombre: "Aviso legal"
 title: Aviso legal | PROB Medicina Física y Rehabilitación
 description: Aviso legal del sitio web probrehabilitacion.com.
 path: /aviso-legal/

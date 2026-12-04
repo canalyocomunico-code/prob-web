@@ -1,4 +1,5 @@
 ---
+nombre: "¿Si cruje, se ha colocado?"
 title: "\"Si cruje, se ha colocado\": ¿mito o realidad? | PROB"
 description: El crujido de una articulación es gas que se libera al separarla, no un hueso que vuelve a su sitio. Qué significa y qué hacer si necesitas crujirte a menudo.
 path: /consejos/crujido-articulaciones/

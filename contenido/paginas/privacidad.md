@@ -1,4 +1,5 @@
 ---
+nombre: "Política de privacidad"
 title: Política de privacidad | PROB Medicina Física y Rehabilitación
 description: Política de privacidad y protección de datos de PROB Medicina Física y Rehabilitación.
 path: /privacidad/

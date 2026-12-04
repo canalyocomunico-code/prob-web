@@ -1,4 +1,5 @@
 ---
+nombre: "Fisioterapia"
 title: Fisioterapia en Palma · {{P:fisioterapia}} la sesión | PROB
 description: Fisioterapia en Palma con Luis Alberto León, más de 15 años de experiencia, coordinada con la médica rehabilitadora. Dolor de espalda, lesiones, postoperatorios y rehabilitación neurológica. {{PD:fisioterapia}}.
 path: /fisioterapia-palma/

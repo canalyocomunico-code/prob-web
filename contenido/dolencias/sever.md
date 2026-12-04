@@ -1,4 +1,5 @@
 ---
+nombre: "Enfermedad de Sever"
 title: Enfermedad de Sever (dolor de talón infantil), Palma | PROB
 description: "Enfermedad de Sever: dolor de talón en niños y adolescentes deportistas. Diagnóstico y tratamiento en Palma con médica rehabilitadora. {{PD:consulta}}."
 path: /patologias/enfermedad-de-sever/

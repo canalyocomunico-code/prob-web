@@ -1,4 +1,5 @@
 ---
+nombre: "¿Reposo total?"
 title: "\"Si duele, reposo total\": ¿mito o realidad? | PROB"
 description: En la mayoría de dolores de espalda y lesiones musculares, el reposo absoluto retrasa la recuperación. Te explicamos por qué y cuándo sí hay que parar.
 path: /consejos/reposo-total-mito/

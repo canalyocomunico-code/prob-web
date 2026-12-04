@@ -1,4 +1,5 @@
 ---
+nombre: "El centro"
 title: El centro · Instalaciones de PROB en Palma (Pare Cerdà, 16)
 description: "Instalaciones de PROB en Carrer del Pare Cerdà, 16, Palma: consulta médica con ecógrafo, dos boxes privados, sala de rehabilitación con paralelas y zona de ejercicio terapéutico. Cómo llegar."
 path: /centro/

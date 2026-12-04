@@ -1,4 +1,5 @@
 ---
+nombre: "Luis Alberto León"
 title: Luis Alberto León · Fisioterapeuta en Palma | PROB
 description: Luis Alberto León es fisioterapeuta en PROB, Palma, con más de 15 años de experiencia en fisioterapia neurológica, pediátrica, ejercicio terapéutico, readaptación deportiva y rehabilitación postquirúrgica.
 path: /equipo/luis-alberto-leon/

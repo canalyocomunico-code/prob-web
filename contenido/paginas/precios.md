@@ -1,4 +1,5 @@
 ---
+nombre: "Precios"
 title: Precios · Médico rehabilitador y fisioterapia en Palma | PROB
 description: "Precios de PROB en Palma: consulta médica {{P:consulta}}, con ecografía {{P:ecografia}}, infiltración e informes {{P:informe}}, fisioterapia {{P:fisioterapia}}, psicología {{P:psicologia}}, logopedia {{P:logopedia}}."
 path: /precios/

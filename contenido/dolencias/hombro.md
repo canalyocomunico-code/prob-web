@@ -1,4 +1,5 @@
 ---
+nombre: "Hombro doloroso"
 title: Hombro doloroso y manguito rotador en Palma | PROB
 description: "Diagnóstico y tratamiento del hombro doloroso en Palma: tendinopatía y rotura del manguito rotador, bursitis subacromial. Ecografía en consulta, infiltración ecoguiada y fisioterapia."
 path: /patologias/hombro-doloroso-manguito-rotador/

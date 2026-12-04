@@ -1,4 +1,5 @@
 ---
+nombre: "Prevención de caídas en adultos mayores"
 title: Prevención de caídas en mayores en Palma | PROB
 description: "Valoración funcional y prevención de caídas en adultos mayores en Palma: médica rehabilitadora y fisioterapia para el equilibrio. {{PD:consulta}}."
 path: /prevencion-de-caidas-palma/

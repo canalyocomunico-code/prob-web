@@ -1,4 +1,5 @@
 ---
+nombre: "Prevención de lesiones y optimización deportiva"
 title: Prevención de lesiones deportivas en Palma | PROB
 description: "Consulta de prevención de lesiones y optimización deportiva en Palma: valoración médica, puntos débiles y plan de fuerza. {{PD:consulta}}."
 path: /prevencion-lesiones-deportivas-palma/

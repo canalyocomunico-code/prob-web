@@ -1,4 +1,5 @@
 ---
+nombre: "¿Frío o calor?"
 title: ¿Frío o calor para el dolor? Cuándo usar cada uno | PROB
 description: ¿El calor siempre alivia? Depende. En una lesión reciente suele ir mejor el frío; en contracturas o dolor que dura tiempo, el calor. Te lo explica la médica rehabilitadora.
 path: /consejos/frio-o-calor/

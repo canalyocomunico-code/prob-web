@@ -1,4 +1,5 @@
 ---
+nombre: "Readaptación y optimización deportiva"
 title: Readaptación y optimización deportiva en Palma | PROB
 description: Readaptación deportiva tras lesión y optimización del rendimiento en Palma. Vuelta al deporte con criterios objetivos, fuerza y control motor, con médica rehabilitadora y fisioterapeuta.
 path: /readaptacion-deportiva-palma/

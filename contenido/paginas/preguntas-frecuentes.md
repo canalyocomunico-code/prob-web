@@ -1,4 +1,5 @@
 ---
+nombre: "Preguntas frecuentes"
 title: Preguntas frecuentes · PROB Rehabilitación Palma
 description: "Respuestas sobre PROB en Palma: qué hace un médico rehabilitador, si hace falta volante, precios, mutuas, domicilio, horario, ecografía, infiltraciones y primera visita."
 path: /preguntas-frecuentes/

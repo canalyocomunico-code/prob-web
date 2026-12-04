@@ -1,4 +1,5 @@
 ---
+nombre: "María del Diego Barquín"
 title: María del Diego Barquín · Psicóloga en Palma | PROB
 description: "María del Diego Barquín es psicóloga y colabora con PROB en Palma: dolor crónico, adaptación tras una lesión o enfermedad neurológica y bienestar emocional durante la rehabilitación."
 path: /equipo/maria-del-diego-barquin/

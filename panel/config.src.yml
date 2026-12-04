@@ -1,7 +1,7 @@
 # Panel de contenido (Decap CMS). Documentación: https://decapcms.org/docs/
 backend:
   name: github
-  repo: CAMBIAR-ORGANIZACION/prob-web   # ← organización/repositorio en GitHub
+  repo: canalyocomunico-code/prob-web   # ← organización/repositorio en GitHub
   branch: main
   commit_messages:
     create: "Crear {{collection}} «{{slug}}»"

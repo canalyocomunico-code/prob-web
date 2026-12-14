@@ -9,7 +9,7 @@
 //
 // Marcadores disponibles en textos y campos:
 //   {{P:clave}} «desde 90 €» · {{PD:clave}} «Desde 90 €» · {{N:clave}} «90»  (claves de datos/precios.yml)
-//   {{FAQ}} {{REVIEWED}} {{PRECIO}} {{INSTAGRAM}} {{BYLINE}} {{AREAS}} {{YT:id}}
+//   {{FAQ}} {{REVIEWED}} {{PRECIO}} {{INSTAGRAM}} {{BYLINE}} {{AREAS}} {{MAPA}} {{YT:id}}
 //   {{RELATED:slug,slug}} {{CARDS:slug,slug}} {{CTA:Título|Texto}} {{WA}} {{WA_ICON}} {{ARROW}}
 import fs from "node:fs";
 import path from "node:path";
@@ -96,11 +96,24 @@ const ctaHtml = (t, x, wa) => `    <section class="section">
 
 // La revisión médica solo se declara cuando la ficha lleva «revisado: AAAA-MM-DD»
 function reviewedHtml(fecha) {
-  const txt = fecha
-    ? `Contenido revisado por <b>Dra. Mariana Pacheco</b>, especialista en Medicina Física y Rehabilitación · Nº col. 070853159<br>Última revisión: ${fechaLarga(fecha)}`
-    : `<span class="pending">Pendiente: revisión médica de la Dra. Mariana Pacheco (nº col. 070853159)</span>`;
+  if (!fecha) return "";
+  const txt = `Contenido revisado por <b>Dra. Mariana Pacheco</b>, especialista en Medicina Física y Rehabilitación · Nº col. 070853159<br>Última revisión: ${fechaLarga(fecha)}`;
   return `          <div class="reviewed"><img src="/assets/img/dra-mariana-pacheco.jpg" alt="" width="56" height="56" loading="lazy"><p style="margin:0">${txt}</p></div>`;
 }
+
+// Mapa de Google: solo se carga (y conecta con Google) al pulsar el botón
+const MAPA_URL = "https://www.google.com/maps?cid=3383211823804370816";
+const mapaHtml = () => `<div class="map-card map-card--mapa reveal reveal-delay-1">
+            <img src="/assets/img/fachada-prob.jpg" alt="Fachada de PROB en Carrer del Pare Cerdà, 16, Palma" width="1600" height="1067" loading="lazy">
+            <div class="map-card__overlay">
+              <p><b style="color:var(--navy)">PROB Medicina Física y Rehabilitación</b><br>Carrer del Pare Cerdà, 16 · 07014 Palma</p>
+              <div class="map-card__btns">
+                <button class="btn btn--small" type="button" data-mapa="${MAPA_URL}&amp;hl=es&amp;output=embed">Ver el mapa</button>
+                <a class="btn btn--ghost btn--small" href="${MAPA_URL}" target="_blank" rel="noopener">Cómo llegar</a>
+              </div>
+              <small>Al pulsar «Ver el mapa» se carga Google Maps, que puede usar <a href="/cookies/">cookies</a>.</small>
+            </div>
+          </div>`;
 
 function precioHtml(m) {
   let h = "";
@@ -241,6 +254,7 @@ for (const file of [...fichas(path.join(ROOT, "contenido"))].sort()) {
       ytNodes.push(`{ "@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=${id}", "name": ${jsonStr(v.titulo)}, "description": ${jsonStr(v.descripcion)}, "thumbnailUrl": "${BASE}/assets/img/yt-${id}.jpg", "uploadDate": "${v.fecha}", "duration": "${v.duracion}", "embedUrl": "https://www.youtube-nocookie.com/embed/${id}", "contentUrl": "https://www.youtube.com/watch?v=${id}", "publisher": { "@id": "${BASE}/#clinica" } }`);
       return `<figure class="${v.vertical ? "yt yt--v" : "yt"} reveal"><a class="yt__link" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" target="_blank" rel="noopener" aria-label="Reproducir vídeo: ${v.titulo}"><img src="/assets/img/yt-${id}.jpg" alt="" loading="lazy"><span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption>${v.titulo} · <span>Al reproducir, el vídeo se carga desde YouTube.</span></figcaption></figure>`;
     });
+    main = main.replaceAll("{{MAPA}}", mapaHtml);
     if (main.includes("{{AREAS}}")) {
       let ar = `        <div class="areas">\n`;
       for (const a of areas) ar += `          <div class="area reveal" id="area-${a.id}"><h3>${a.titulo}</h3><ul>${a.enlaces.map(e => `<li><a href="${e.url}">${e.texto}</a></li>`).join("")}</ul></div>\n`;
@@ -327,3 +341,10 @@ if (fs.existsSync(llms)) fs.writeFileSync(llms, precio(fs.readFileSync(llms, "ut
 
 if (errores.length) { console.error("ERRORES:\n" + errores.join("\n")); process.exit(1); }
 console.log(`Generadas ${count} páginas · sitemap con ${sitemap.length} URLs · versión ${version}`);
+
+// Mientras la web esté en la dirección provisional de Netlify, que los buscadores no la indexen.
+// Al poner probrehabilitacion.com como dominio principal en Netlify y volver a publicar, desaparece solo.
+if (process.env.NETLIFY && !(process.env.URL || "").includes("probrehabilitacion.com")) {
+  fs.appendFileSync(path.join(OUT, "_headers"), "\n/*\n  X-Robots-Tag: noindex\n");
+  console.log("Dirección provisional: añadido noindex");
+}

@@ -11,7 +11,6 @@ formato: html
       <div class="wrap">
         <div class="prose" style="margin:0 auto">
           <h1>Política de cookies</h1>
-          <div class="callout"><p><strong>Borrador pendiente de revisión.</strong> Si se añade analítica (Google Analytics u otra), píxeles publicitarios o mapas incrustados, habrá que actualizar esta política e incorporar un banner de consentimiento antes de activarlos.</p></div>
 
           <h2>¿Qué son las cookies?</h2>
           <p>Son pequeños archivos que un sitio web guarda en tu navegador para recordar información sobre tu visita.</p>
@@ -21,6 +20,9 @@ formato: html
           <p>Al pulsar enlaces externos (WhatsApp, Google Maps, Instagram, YouTube) sales de esta web y se aplican las políticas de esos servicios.</p>
           <h2>Vídeos de YouTube</h2>
           <p>Los vídeos se muestran inicialmente como una imagen alojada en nuestro servidor; no se conecta con YouTube hasta que pulsas el botón de reproducir. En ese momento el vídeo se carga desde <strong>youtube-nocookie.com</strong>, el modo de privacidad mejorada de YouTube (Google Ireland Ltd.), que no guarda cookies de seguimiento antes de la reproducción. Durante la reproducción, YouTube puede utilizar almacenamiento local según su propia política de privacidad.</p>
+
+          <h2>Mapa de Google</h2>
+          <p>El mapa tampoco se carga al abrir la página: no se conecta con Google hasta que pulsas «Ver el mapa». En ese momento se carga desde <strong>google.com</strong> (Google Ireland Ltd.), que recibe tu dirección IP y puede utilizar cookies según su <a href="https://policies.google.com/technologies/cookies?hl=es" target="_blank" rel="noopener">política de cookies</a>.</p>
 
           <h2>Cómo gestionar las cookies</h2>
           <p>Puedes configurar tu navegador para bloquear o eliminar cookies en cualquier momento desde sus ajustes de privacidad.</p>

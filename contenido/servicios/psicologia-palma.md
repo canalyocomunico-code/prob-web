@@ -79,7 +79,7 @@ faq:
 
           <section id="psicologa">
             <h2>La psicóloga</h2>
-            <p><a href="/equipo/maria-del-diego-barquin/">María del Diego Barquín</a> es psicóloga y colabora con PROB en la atención a sus pacientes. Nº de colegiada: B-02763 (Col·legi Oficial de Psicologia de les Illes Balears). Modalidad (presencial / online): <span class="pending">pendiente de confirmar</span>.</p>
+            <p><a href="/equipo/maria-del-diego-barquin/">María del Diego Barquín</a> es psicóloga y colabora con PROB en la atención a sus pacientes. Nº de colegiada: B-02763 (Col·legi Oficial de Psicologia de les Illes Balears).</p>
           </section>
 
           <section id="preguntas">

@@ -12,7 +12,7 @@ faq:
   - pregunta: ¿Puedo venir acompañado?
     respuesta: Sí. En pacientes mayores, niños o personas con enfermedad neurológica, lo recomendamos.
   - pregunta: ¿Cómo se paga?
-    respuesta: "Al final de cada visita. Te entregamos factura. Formas de pago: <span class=\"pending\">pendiente de confirmar</span>."
+    respuesta: "Al final de cada visita. Te entregamos factura."
   - pregunta: ¿Y si no puedo acudir?
     respuesta: Avísanos con la mayor antelación posible por WhatsApp o por teléfono para liberar la cita.
 ---

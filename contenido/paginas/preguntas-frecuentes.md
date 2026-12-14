@@ -22,7 +22,7 @@ faq:
   - pregunta: ¿Atendéis a domicilio?
     respuesta: "Sí, en Palma y Calvià: consulta médica {{P:domicilio_medico}} y fisioterapia {{P:domicilio_fisio}}."
   - pregunta: ¿Atendéis a niños?
-    respuesta: Sí. Tenemos fisioterapia pediátrica y del neurodesarrollo, en una sala adaptada.
+    respuesta: Sí. Tenemos fisioterapia pediátrica y del neurodesarrollo, en una sala adaptada. El primer paso es siempre una valoración con la médica rehabilitadora.
   - pregunta: ¿Qué horario tenéis?
     respuesta: De lunes a viernes de 9:00 a 16:00 y de 17:30 a 21:00, y los sábados de 9:00 a 14:00. Domingo cerrado.
   - pregunta: ¿Dónde estáis?

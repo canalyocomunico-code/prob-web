@@ -43,7 +43,6 @@ schema_extra: |-
               <li>Formación en electromiografía.</li>
               <li>Diplomada en psicología positiva.</li>
             </ul>
-            <p class="person__col"><span class="pending">Pendiente: centros y años de formación, y trayectoria profesional (hospitales, docencia, publicaciones)</span></p>
           </section>
 
           <section>

@@ -11,18 +11,14 @@ formato: html
       <div class="wrap">
         <div class="prose" style="margin:0 auto">
           <h1>Aviso legal</h1>
-          <div class="callout"><p><strong>Borrador pendiente de revisión legal.</strong> Completar los datos marcados y validar con la asesoría del cliente antes de publicar.</p></div>
 
           <h2>Datos identificativos</h2>
           <p>En cumplimiento de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa:</p>
           <ul>
-            <li>Titular: <span class="pending">razón social o nombre del titular</span></li>
-            <li>NIF/CIF: <span class="pending">pendiente</span></li>
+            <li>Nombre comercial: PROB Medicina Física y Rehabilitación</li>
             <li>Domicilio: Carrer del Pare Cerdà, 16, 07014 Palma, Illes Balears</li>
             <li>Teléfono: 602 62 87 55</li>
-            <li>Email: <span class="pending">pendiente</span></li>
-            <li>Datos registrales: <span class="pending">pendiente, si aplica</span></li>
-            <li>Centro sanitario autorizado por la Conselleria de Salut del Govern de les Illes Balears con nº de registro: <span class="pending">pendiente</span></li>
+            <li>Centro sanitario autorizado por la Conselleria de Salut del Govern de les Illes Balears con nº de registro: 6502</li>
           </ul>
 
           <h2>Profesionales sanitarios</h2>

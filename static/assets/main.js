@@ -103,6 +103,27 @@
     });
   }
 
+  /* Mapa de Google: solo se carga al pulsar «Ver el mapa» */
+  function initMapa() {
+    document.querySelectorAll("button[data-mapa]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var card = b.closest(".map-card");
+        var iframe = document.createElement("iframe");
+        iframe.src = b.dataset.mapa;
+        iframe.title = "Mapa: PROB Medicina Física y Rehabilitación, Carrer del Pare Cerdà 16, Palma";
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        var foto = card.querySelector("img");
+        if (foto) foto.replaceWith(iframe);
+        var nota = card.querySelector("small");
+        if (nota) nota.remove();
+        b.remove();
+        card.classList.add("is-loaded");
+        iframe.focus();
+      });
+    });
+  }
+
   /* Año del pie */
   function initYear() {
     document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
@@ -114,6 +135,7 @@
     safe(initReveal, "reveal");
     safe(initToc, "índice");
     safe(initYouTube, "youtube");
+    safe(initMapa, "mapa");
     safe(initYear, "año");
   }
 

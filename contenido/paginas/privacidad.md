@@ -11,10 +11,9 @@ formato: html
       <div class="wrap">
         <div class="prose" style="margin:0 auto">
           <h1>Política de privacidad</h1>
-          <div class="callout"><p><strong>Borrador pendiente de revisión legal.</strong> Debe validarlo la asesoría o el delegado de protección de datos del centro, en especial lo relativo a datos de salud.</p></div>
 
           <h2>Responsable del tratamiento</h2>
-          <p><span class="pending">Razón social</span>, NIF <span class="pending">pendiente</span>, Carrer del Pare Cerdà, 16, 07014 Palma. Contacto: <span class="pending">email</span>. Delegado de protección de datos: <span class="pending">si aplica</span>.</p>
+          <p>PROB Medicina Física y Rehabilitación, Carrer del Pare Cerdà, 16, 07014 Palma. Teléfono: 602 62 87 55.</p>
 
           <h2>Qué datos tratamos y para qué</h2>
           <ul>
@@ -30,10 +29,10 @@ formato: html
           <p>La historia clínica se conserva durante los plazos que establece la normativa sanitaria. El resto de datos, mientras dure la relación y los plazos legales aplicables.</p>
 
           <h2>Destinatarios</h2>
-          <p>No cedemos tus datos a terceros salvo obligación legal o cuando sea necesario para tu asistencia (por ejemplo, un informe a tu médico con tu conocimiento). <span class="pending">Indicar encargados de tratamiento: software de gestión clínica, hosting, etc.</span></p>
+          <p>No cedemos tus datos a terceros salvo obligación legal o cuando sea necesario para tu asistencia (por ejemplo, un informe a tu médico con tu conocimiento).</p>
 
           <h2>Tus derechos</h2>
-          <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <span class="pending">email</span>, y reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+          <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad por escrito en Carrer del Pare Cerdà, 16, 07014 Palma, y reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
 
           <h2>WhatsApp</h2>
           <p>Si nos contactas por WhatsApp, ten en cuenta que es un servicio de un tercero (Meta). Te recomendamos no enviar por esta vía información de salud detallada.</p>

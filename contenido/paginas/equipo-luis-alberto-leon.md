@@ -40,7 +40,6 @@ schema_extra: |-
               <li>Diplomado en Fisioterapia.</li>
               <li>Máster en Actividad Física y Salud, especialidad en readaptación deportiva.</li>
             </ul>
-            <p class="person__col"><span class="pending">Pendiente: centros y años de formación, cursos de fisioterapia neurológica y pediátrica, trayectoria</span></p>
           </section>
 
           <section>

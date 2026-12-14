@@ -35,11 +35,6 @@ schema_extra: |-
       <div class="wrap">
         <div class="prose" style="margin:0 auto">
           <section>
-            <h2>Formación y trayectoria</h2>
-            <p><span class="pending">Pendiente: titulación (Grado en Psicología, Máster en Psicología General Sanitaria u otra), formación complementaria y experiencia</span></p>
-            <p><span class="pending">Pendiente: modalidad de atención (presencial, online o ambas)</span></p>
-          </section>
-          <section>
             <h2>En qué puede ayudarte</h2>
             <ul>
               <li>Manejo del dolor crónico y del miedo al movimiento.</li>

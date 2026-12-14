@@ -3,6 +3,8 @@
 > Centro privado de Medicina Física y Rehabilitación en Palma (Mallorca). Médica rehabilitadora y fisioterapeuta trabajan en el mismo centro: diagnóstico con ecografía musculoesquelética en consulta, infiltraciones ecoguiadas y rehabilitación coordinada. También psicología, logopedia, podología y atención a domicilio en Palma y Calvià.
 
 - Dirección: Carrer del Pare Cerdà, 16, 07014 Palma, Illes Balears (España)
+- Ubicación en Google Maps: https://www.google.com/maps?cid=3383211823804370816
+- Centro sanitario autorizado nº 6502
 - Teléfono y WhatsApp: +34 602 62 87 55
 - Horario: lunes a viernes de 9:00 a 16:00 y de 17:30 a 21:00; sábados de 9:00 a 14:00; domingo cerrado
 - Centro privado: no trabaja con mutuas ni aseguradoras. No hace falta volante.
@@ -26,7 +28,7 @@ Colabora:
 - [Infiltraciones ecoguiadas](https://probrehabilitacion.com/infiltraciones-ecoguiadas-palma/) (corticoide, ácido hialurónico, plasma rico en plaquetas): {{P:infiltracion}}
 - [Fisioterapia](https://probrehabilitacion.com/fisioterapia-palma/): {{P:fisioterapia}} por sesión
 - [Rehabilitación neurológica](https://probrehabilitacion.com/rehabilitacion-neurologica-palma/) (ictus, Parkinson, esclerosis múltiple, lesión medular): valoración médica {{P:consulta}}, fisioterapia {{P:fisioterapia}}
-- [Fisioterapia pediátrica](https://probrehabilitacion.com/fisioterapia-pediatrica-palma/): {{P:fisioterapia}} por sesión
+- [Fisioterapia pediátrica](https://probrehabilitacion.com/fisioterapia-pediatrica-palma/): {{P:fisioterapia}} por sesión, siempre tras una primera valoración con la médica rehabilitadora
 - [Logopedia](https://probrehabilitacion.com/logopedia-palma/): {{P:logopedia}} por sesión
 - [Psicología](https://probrehabilitacion.com/psicologia-palma/): {{P:psicologia}} por sesión
 - [Informes médicos y para discapacidad](https://probrehabilitacion.com/informes-medicos-discapacidad-palma/): {{P:informe}}

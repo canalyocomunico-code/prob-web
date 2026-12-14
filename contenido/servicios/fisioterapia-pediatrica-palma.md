@@ -16,7 +16,7 @@ faq:
   - pregunta: ¿A partir de qué edad atendéis?
     respuesta: Desde bebés de pocos meses hasta la adolescencia.
   - pregunta: ¿Necesito que me lo mande el pediatra?
-    respuesta: No es obligatorio. Si el pediatra o el neuropediatra os ha dado un informe, traedlo a la primera sesión.
+    respuesta: No es obligatorio. El primer paso es una valoración con nuestra médica rehabilitadora. Si el pediatra o el neuropediatra os ha dado un informe, traedlo a esa primera cita.
   - pregunta: ¿Los padres están presentes?
     respuesta: Sí. Participáis en la sesión y os enseñamos qué hacer en casa, que es donde el niño pasa la mayor parte del tiempo.
   - pregunta: ¿Cómo son las sesiones?
@@ -27,7 +27,7 @@ faq:
         <div>
           <p class="eyebrow">Infancia</p>
           <h1>Fisioterapia pediátrica en Palma</h1>
-          <p class="lead">Fisioterapia del neurodesarrollo y de las alteraciones motoras en bebés, niños y adolescentes, a través del juego y en una sala adaptada. Con la familia como parte del tratamiento y la médica rehabilitadora disponible para la valoración.</p>
+          <p class="lead">Fisioterapia del neurodesarrollo y de las alteraciones motoras en bebés, niños y adolescentes, a través del juego y en una sala adaptada. Con una primera valoración siempre por la médica rehabilitadora y la familia como parte del tratamiento.</p>
           <div class="price-tag"><span>Sesión</span><b>{{P:fisioterapia}}</b></div>
           <div class="btn-row">
             <a class="btn btn--wa" href="{{WA}}" target="_blank" rel="noopener">{{WA_ICON}} Pedir cita por WhatsApp</a>
@@ -56,7 +56,7 @@ faq:
         <div class="prose">
           <div class="summary reveal" style="margin-bottom:48px">
             <span class="summary__label">En resumen</span>
-            <p>La <strong>fisioterapia pediátrica</strong> en PROB la realiza <strong>Luis Alberto León</strong>, fisioterapeuta especializado en fisioterapia pediátrica y del neurodesarrollo. La sesión cuesta <strong>{{P:fisioterapia}}</strong>. Atendemos retraso en el desarrollo motor, alteraciones de la marcha, tortícolis, patología neurológica infantil y lesiones en niños deportistas.</p>
+            <p>La <strong>fisioterapia pediátrica</strong> en PROB la realiza <strong>Luis Alberto León</strong>, fisioterapeuta especializado en fisioterapia pediátrica y del neurodesarrollo, siempre después de una primera valoración con la médica rehabilitadora. La sesión cuesta <strong>{{P:fisioterapia}}</strong>. Atendemos retraso en el desarrollo motor, alteraciones de la marcha, tortícolis, patología neurológica infantil y lesiones en niños deportistas.</p>
           </div>
 
           <section id="cuando">
@@ -71,7 +71,7 @@ faq:
 
           <section id="como">
             <h2>Cómo trabajamos</h2>
-            <p>Empezamos con una valoración del desarrollo y fijamos objetivos con la familia. Las sesiones se basan en el juego y en el movimiento activo del niño, y siempre terminan con pautas sencillas para casa. Si hace falta una valoración médica, la <a href="/medico-rehabilitador-palma/">médica rehabilitadora</a> lo ve en el mismo centro.</p>
+            <p>El primer paso es siempre una valoración con la Dra. Mariana Pacheco, <a href="/medico-rehabilitador-palma/">médica rehabilitadora</a>, en el mismo centro. Después fijamos los objetivos con la familia y empiezan las sesiones de fisioterapia, que se basan en el juego y en el movimiento activo del niño y siempre terminan con pautas sencillas para casa.</p>
             <figure class="inline-photo reveal">
               <img src="/assets/img/valoracion-infantil.jpg" alt="La Dra. Pacheco valora a una niña junto a su madre" width="1600" height="1067" loading="lazy">
             </figure>

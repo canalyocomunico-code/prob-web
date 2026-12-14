@@ -586,3 +586,11 @@ strong { color: var(--navy); font-weight: 600; }
 .area li a { display: block; padding: 7px 0; color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--line); }
 .area li:last-child a { border-bottom: 0; }
 .area li a:hover { color: var(--navy); text-decoration: underline; }
+
+/* Mapa de Google (se carga al pulsar) */
+.map-card__btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.map-card__overlay small { flex-basis: 100%; font-size: .8rem; color: var(--muted); line-height: 1.4; }
+.map-card--mapa { min-height: 460px; }
+.map-card--mapa.is-loaded { display: flex; flex-direction: column; background: #fff; box-shadow: var(--shadow); }
+.map-card--mapa iframe { flex: 1; width: 100%; min-height: 360px; border: 0; }
+.map-card--mapa.is-loaded .map-card__overlay { position: static; box-shadow: none; border-radius: 0; }

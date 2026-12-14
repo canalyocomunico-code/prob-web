@@ -1,5 +1,6 @@
 ---
 nombre: "Artrosis de rodilla"
+revisado: 2026-12-14
 title: "Artrosis de rodilla: tratamiento en Palma | PROB"
 description: "Tratamiento de la artrosis de rodilla en Palma: ejercicio terapéutico, fisioterapia e infiltraciones ecoguiadas de ácido hialurónico, PRP o corticoide, valoradas por médica rehabilitadora."
 path: /patologias/artrosis-de-rodilla/

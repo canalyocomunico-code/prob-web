@@ -1,5 +1,6 @@
 ---
 nombre: "Ecografía musculoesquelética"
+revisado: 2026-12-14
 title: Ecografía musculoesquelética en Palma · {{P:ecografia}} | PROB
 description: Consulta con médica rehabilitadora y ecografía musculoesquelética en la misma visita, en Palma. Tendones, músculos, ligamentos y articulaciones en tiempo real. {{PD:ecografia}}, sin volante.
 path: /ecografia-musculoesqueletica-palma/

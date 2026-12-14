@@ -1,5 +1,6 @@
 ---
 nombre: "Infiltraciones ecoguiadas"
+revisado: 2026-12-14
 title: Infiltraciones ecoguiadas en Palma · {{P:infiltracion}} | PROB
 description: "Infiltraciones guiadas por ecografía en Palma: corticoide, ácido hialurónico y plasma rico en plaquetas (PRP) para artrosis, tendinopatías y bursitis. Las realiza la médica rehabilitadora. {{PD:infiltracion}}."
 path: /infiltraciones-ecoguiadas-palma/

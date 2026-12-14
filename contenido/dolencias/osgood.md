@@ -1,5 +1,6 @@
 ---
 nombre: "Enfermedad de Osgood-Schlatter"
+revisado: 2026-12-14
 title: "Osgood-Schlatter: dolor de rodilla en adolescentes | PROB"
 description: "Enfermedad de Osgood-Schlatter en Palma: dolor bajo la rodilla en adolescentes deportistas. Valoración médica y fisioterapia. Consulta {{P:consulta}}."
 path: /patologias/enfermedad-de-osgood-schlatter/

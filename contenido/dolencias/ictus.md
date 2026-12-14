@@ -1,5 +1,6 @@
 ---
 nombre: "Ictus"
+revisado: 2026-12-14
 title: Rehabilitación tras un ictus en Palma | PROB
 description: "Rehabilitación después de un ictus en Palma: médica rehabilitadora, fisioterapia neurológica, logopedia y psicología en un mismo programa. Marcha, brazo, habla y deglución. También a domicilio."
 path: /patologias/ictus/

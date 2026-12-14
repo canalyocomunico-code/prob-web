@@ -1,5 +1,6 @@
 ---
 nombre: "Cuidar a un familiar tras un ictus"
+revisado: 2026-12-14
 title: "Cuidar a un familiar tras un ictus: 3 consejos | PROB Palma"
 description: "Si cuidas de alguien después de un ictus o con una enfermedad neurológica: deja que haga lo que pueda solo, revisa la casa para evitar caídas y cuídate tú también."
 path: /consejos/cuidar-familiar-ictus/

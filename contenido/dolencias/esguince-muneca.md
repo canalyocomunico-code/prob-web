@@ -1,5 +1,6 @@
 ---
 nombre: "Esguince de muñeca"
+revisado: 2026-12-14
 title: "Esguince de muñeca: tratamiento en Palma | PROB"
 description: "Esguince de muñeca en Palma: cuándo descartar una fractura, tratamiento y fisioterapia. Consulta médica {{P:consulta}} y fisioterapia {{P:fisioterapia}}."
 path: /patologias/esguince-de-muneca/

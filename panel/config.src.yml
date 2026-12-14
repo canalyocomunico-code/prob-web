@@ -126,6 +126,15 @@ collections:
   - name: datos
     label: Datos del centro
     files:
+      - name: legal
+        label: Datos legales y email
+        file: datos/legal.yml
+        fields:
+          - { label: "Titular (razón social o nombre completo)", name: titular, widget: string, required: false, hint: "Aparece en el aviso legal y la privacidad. Vacío = no se muestra" }
+          - { label: "NIF", name: nif, widget: string, required: false }
+          - { label: "Datos registrales (solo si es sociedad)", name: registro, widget: string, required: false, hint: "Registro Mercantil, tomo, folio, hoja" }
+          - { label: "Delegado de protección de datos (nombre y contacto)", name: dpd, widget: string, required: false }
+          - { label: "Email de contacto", name: email, widget: string }
       - name: precios
         label: Precios (catálogo)
         file: datos/precios.yml

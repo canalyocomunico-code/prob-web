@@ -1,5 +1,6 @@
 ---
 nombre: "Lesiones deportivas y desgarros musculares"
+revisado: 2026-12-14
 title: Desgarro muscular y lesiones deportivas en Palma | PROB
 description: "Desgarros, roturas fibrilares y lesiones deportivas en Palma: diagnóstico con ecografía, fisioterapia y readaptación. Consulta {{P:consulta}}."
 path: /patologias/lesiones-deportivas-desgarros-musculares/

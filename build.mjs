@@ -9,7 +9,7 @@
 //
 // Marcadores disponibles en textos y campos:
 //   {{P:clave}} «desde 90 €» · {{PD:clave}} «Desde 90 €» · {{N:clave}} «90»  (claves de datos/precios.yml)
-//   {{FAQ}} {{REVIEWED}} {{PRECIO}} {{INSTAGRAM}} {{BYLINE}} {{AREAS}} {{MAPA}} {{YT:id}}
+//   {{FAQ}} {{REVIEWED}} {{PRECIO}} {{INSTAGRAM}} {{BYLINE}} {{AREAS}} {{MAPA}} {{YT:id}} {{EMAIL}} {{LEGAL_TITULAR}} {{LEGAL_DPD}}
 //   {{RELATED:slug,slug}} {{CARDS:slug,slug}} {{CTA:Título|Texto}} {{WA}} {{WA_ICON}} {{ARROW}}
 import fs from "node:fs";
 import path from "node:path";
@@ -40,6 +40,14 @@ const fechaLarga = iso => new Intl.DateTimeFormat("es-ES", { day: "numeric", mon
 
 const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>';
+
+// Datos del titular (datos/legal.yml): solo se muestra lo que esté rellenado
+const legal = datos("legal");
+const liLegal = (etiqueta, v) => v ? `            <li>${etiqueta}: ${escAttr(v)}</li>\n` : "";
+const legalTitular = (liLegal("Titular", legal.titular) + liLegal("Nombre comercial", "PROB Medicina Física y Rehabilitación")
+  + liLegal("NIF", legal.nif) + liLegal("Datos registrales", legal.registro)).trimEnd();
+const legalDpd = liLegal("Delegado de protección de datos", legal.dpd).trimEnd();
+const conLegal = s => s.replaceAll("{{LEGAL_TITULAR}}", () => legalTitular).replaceAll(/\{\{LEGAL_DPD\}\}\n?/g, () => legalDpd && legalDpd + "\n").replaceAll("{{EMAIL}}", () => legal.email);
 
 // Precios: {{P:clave}} / {{PD:clave}} / {{N:clave}}
 function precio(s, ficha) {
@@ -254,7 +262,7 @@ for (const file of [...fichas(path.join(ROOT, "contenido"))].sort()) {
       ytNodes.push(`{ "@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=${id}", "name": ${jsonStr(v.titulo)}, "description": ${jsonStr(v.descripcion)}, "thumbnailUrl": "${BASE}/assets/img/yt-${id}.jpg", "uploadDate": "${v.fecha}", "duration": "${v.duracion}", "embedUrl": "https://www.youtube-nocookie.com/embed/${id}", "contentUrl": "https://www.youtube.com/watch?v=${id}", "publisher": { "@id": "${BASE}/#clinica" } }`);
       return `<figure class="${v.vertical ? "yt yt--v" : "yt"} reveal"><a class="yt__link" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" target="_blank" rel="noopener" aria-label="Reproducir vídeo: ${v.titulo}"><img src="/assets/img/yt-${id}.jpg" alt="" loading="lazy"><span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption>${v.titulo} · <span>Al reproducir, el vídeo se carga desde YouTube.</span></figcaption></figure>`;
     });
-    main = main.replaceAll("{{MAPA}}", mapaHtml);
+    main = conLegal(main.replaceAll("{{MAPA}}", mapaHtml));
     if (main.includes("{{AREAS}}")) {
       let ar = `        <div class="areas">\n`;
       for (const a of areas) ar += `          <div class="area reveal" id="area-${a.id}"><h3>${a.titulo}</h3><ul>${a.enlaces.map(e => `<li><a href="${e.url}">${e.texto}</a></li>`).join("")}</ul></div>\n`;
@@ -312,6 +320,7 @@ for (const file of [...fichas(path.join(ROOT, "contenido"))].sort()) {
       .replaceAll("{{ROBOTS}}", m.noindex === "yes" ? '  <meta name="robots" content="noindex, follow">' : "")
       .replaceAll("{{VERSION}}", version).replaceAll("{{SCHEMA}}", () => schema).replaceAll("{{BREADCRUMB}}", crumbHtml)
       .replaceAll("{{WA}}", wa).replaceAll("{{MAIN}}", () => main);
+    html = conLegal(html);
 
     const dir = path.join(OUT, ...p.split("/").filter(Boolean));
     fs.mkdirSync(dir, { recursive: true });
@@ -327,7 +336,7 @@ for (const file of [...fichas(path.join(ROOT, "contenido"))].sort()) {
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.join("\n")}\n</urlset>\n`);
 // llms.txt: precios siempre al día
 const llms = path.join(OUT, "llms.txt");
-if (fs.existsSync(llms)) fs.writeFileSync(llms, precio(fs.readFileSync(llms, "utf8"), "llms.txt"));
+if (fs.existsSync(llms)) fs.writeFileSync(llms, conLegal(precio(fs.readFileSync(llms, "utf8"), "llms.txt")));
 
 // Panel: config.yml final (se aplanan los grupos de campos compartidos x-*)
 {

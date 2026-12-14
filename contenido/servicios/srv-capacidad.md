@@ -1,5 +1,6 @@
 ---
 nombre: "Valoración de la capacidad funcional"
+revisado: 2026-12-14
 title: Valoración de la capacidad funcional en Palma | PROB
 description: "Consulta médica de valoración de la capacidad funcional en Palma: movilidad, fuerza, equilibrio y autonomía. {{PD:consulta}}."
 path: /valoracion-capacidad-funcional-palma/

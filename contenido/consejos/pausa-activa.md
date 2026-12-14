@@ -1,5 +1,6 @@
 ---
 nombre: "Pausa activa en la oficina"
+revisado: 2026-12-14
 title: "Pausa activa en la oficina: 5 ejercicios en 1 minuto | PROB"
 description: ¿Muchas horas frente al ordenador? Cinco ejercicios sencillos para cuello, espalda y muñecas que puedes hacer en tu silla, explicados por nuestro fisioterapeuta.
 path: /consejos/pausa-activa-oficina/

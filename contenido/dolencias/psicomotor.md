@@ -1,5 +1,6 @@
 ---
 nombre: "Retraso del desarrollo psicomotor"
+revisado: 2026-12-14
 title: "Retraso psicomotor infantil: valoración en Palma | PROB"
 description: "Retraso del desarrollo psicomotor en Palma: valoración por médica rehabilitadora y fisioterapia pediátrica en una sala adaptada. Consulta {{P:consulta}}."
 path: /patologias/retraso-desarrollo-psicomotor/

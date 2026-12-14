@@ -1,5 +1,6 @@
 ---
 nombre: "Fisioterapia pediátrica"
+revisado: 2026-12-14
 title: Fisioterapia pediátrica en Palma · Neurodesarrollo | PROB
 description: "Fisioterapia pediátrica y del neurodesarrollo en Palma: retraso motor, alteraciones de la marcha, tortícolis y patología neurológica infantil, en una sala adaptada. Sesión {{P:fisioterapia}}."
 path: /fisioterapia-pediatrica-palma/

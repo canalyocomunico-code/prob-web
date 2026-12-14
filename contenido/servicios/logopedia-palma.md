@@ -1,5 +1,6 @@
 ---
 nombre: "Logopedia"
+revisado: 2026-12-14
 title: Logopedia en Palma · Ictus, voz y deglución | PROB
 description: Logopedia en Palma para trastornos del habla, la voz, el lenguaje y la deglución, especialmente tras un ictus u otra enfermedad neurológica. Coordinada con la médica rehabilitadora. Sesión {{P:logopedia}}.
 path: /logopedia-palma/

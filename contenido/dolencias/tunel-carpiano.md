@@ -1,5 +1,6 @@
 ---
 nombre: "Túnel carpiano"
+revisado: 2026-12-14
 title: Síndrome del túnel carpiano en Palma | PROB
 description: "Diagnóstico del túnel carpiano con exploración y ecografía en Palma, y tratamiento conservador: férula, fisioterapia e infiltración ecoguiada. Médica rehabilitadora."
 path: /patologias/tunel-carpiano/

@@ -1,5 +1,6 @@
 ---
 nombre: "Rehabilitación tras una fractura"
+revisado: 2026-12-14
 title: Rehabilitación tras una fractura en Palma | PROB
 description: Recupera movilidad y fuerza después de una fractura de muñeca, tobillo, hombro o cadera. Médica rehabilitadora y fisioterapia en Palma. {{PD:consulta}}.
 path: /patologias/rehabilitacion-tras-fractura/

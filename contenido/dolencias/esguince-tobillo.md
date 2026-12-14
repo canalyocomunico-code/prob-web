@@ -1,5 +1,6 @@
 ---
 nombre: "Esguince de tobillo"
+revisado: 2026-12-14
 title: "Esguince de tobillo: tratamiento en Palma | PROB"
 description: "Esguince de tobillo en Palma: valoración con ecografía de los ligamentos, fisioterapia y readaptación para volver a correr y evitar recaídas e inestabilidad crónica."
 path: /patologias/esguince-de-tobillo/

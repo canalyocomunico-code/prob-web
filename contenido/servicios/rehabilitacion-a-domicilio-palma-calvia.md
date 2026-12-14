@@ -1,5 +1,6 @@
 ---
 nombre: "Rehabilitación a domicilio"
+revisado: 2026-12-14
 title: Rehabilitación y fisioterapia a domicilio en Palma | PROB
 description: Médico rehabilitador a domicilio ({{P:domicilio_medico}}) y fisioterapia a domicilio ({{P:domicilio_fisio}}) en Palma y Calvià, para personas con movilidad reducida, encamadas o tras una hospitalización.
 path: /rehabilitacion-a-domicilio-palma-calvia/

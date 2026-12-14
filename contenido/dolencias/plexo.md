@@ -1,5 +1,6 @@
 ---
 nombre: "Lesiones del plexo braquial"
+revisado: 2026-12-14
 title: "Lesión del plexo braquial: rehabilitación en Palma | PROB"
 description: "Rehabilitación de lesiones del plexo braquial en Palma: valoración por médica rehabilitadora y fisioterapia para recuperar la función del brazo. {{PD:consulta}}."
 path: /patologias/lesion-plexo-braquial/

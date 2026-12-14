@@ -1,5 +1,6 @@
 ---
 nombre: "Rehabilitación neurológica"
+revisado: 2026-12-14
 title: Rehabilitación neurológica en Palma · Ictus y Parkinson | PROB
 description: Rehabilitación neurológica en Palma para ictus, Parkinson, esclerosis múltiple, lesión medular y nervio periférico. Médica rehabilitadora, fisioterapia, logopedia y psicología en un mismo programa.
 path: /rehabilitacion-neurologica-palma/

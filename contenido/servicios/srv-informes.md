@@ -1,5 +1,6 @@
 ---
 nombre: "Informes médicos y para valoración de discapacidad"
+revisado: 2026-12-14
 title: Informe médico para discapacidad en Palma | PROB
 description: Informe médico para valoración de discapacidad e informe de resumen clínico en Palma, elaborados por médica rehabilitadora. {{PD:informe}}.
 path: /informes-medicos-discapacidad-palma/

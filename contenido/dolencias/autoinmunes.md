@@ -1,5 +1,6 @@
 ---
 nombre: "Valoración funcional en enfermedades autoinmunes"
+revisado: 2026-12-14
 title: Rehabilitación en enfermedades autoinmunes, Palma | PROB
 description: "Valoración funcional en enfermedades autoinmunes en Palma: movilidad, fatiga y autonomía, con médica rehabilitadora. Consulta {{P:consulta}}."
 path: /patologias/enfermedades-autoinmunes/

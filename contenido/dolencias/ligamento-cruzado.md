@@ -1,5 +1,6 @@
 ---
 nombre: "Ligamento cruzado"
+revisado: 2026-12-14
 title: Rehabilitación del ligamento cruzado (LCA) en Palma | PROB
 description: Rehabilitación tras rotura u operación del ligamento cruzado anterior en Palma. Fases, criterios objetivos de vuelta al deporte y seguimiento médico con ecografía. Médica rehabilitadora y fisioterapeuta.
 path: /patologias/ligamento-cruzado/

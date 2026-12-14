@@ -1,5 +1,6 @@
 ---
 nombre: "Prevención de lesiones y optimización funcional laboral"
+revisado: 2026-12-14
 title: Prevención de lesiones laborales en Palma | PROB
 description: "Prevención de lesiones en el trabajo en Palma: valoración médica de tu tarea, tus molestias y tu capacidad, con un plan práctico. {{PD:consulta}}."
 path: /prevencion-lesiones-laborales-palma/

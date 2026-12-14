@@ -1,5 +1,6 @@
 ---
 nombre: "Esguince de rodilla"
+revisado: 2026-12-14
 title: "Esguince de rodilla: tratamiento en Palma | PROB"
 description: "Esguince de rodilla en Palma: valoración de los ligamentos, fisioterapia y vuelta al deporte. Consulta médica {{P:consulta}} y fisioterapia {{P:fisioterapia}}."
 path: /patologias/esguince-de-rodilla/

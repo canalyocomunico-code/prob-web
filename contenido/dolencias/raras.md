@@ -1,5 +1,6 @@
 ---
 nombre: "Valoración funcional en enfermedades raras"
+revisado: 2026-12-14
 title: "Enfermedades raras: valoración funcional en Palma | PROB"
 description: "Valoración funcional en enfermedades raras en Palma: movilidad, autonomía y calidad de vida, con médica rehabilitadora. Consulta {{P:consulta}}."
 path: /patologias/enfermedades-raras/

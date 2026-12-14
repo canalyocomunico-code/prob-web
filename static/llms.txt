@@ -6,6 +6,7 @@
 - Ubicación en Google Maps: https://www.google.com/maps?cid=3383211823804370816
 - Centro sanitario autorizado nº 6502
 - Teléfono y WhatsApp: +34 602 62 87 55
+- Correo electrónico: {{EMAIL}}
 - Horario: lunes a viernes de 9:00 a 16:00 y de 17:30 a 21:00; sábados de 9:00 a 14:00; domingo cerrado
 - Centro privado: no trabaja con mutuas ni aseguradoras. No hace falta volante.
 - Valoración en Google: 5,0 sobre 5 (67 reseñas, octubre de 2026)

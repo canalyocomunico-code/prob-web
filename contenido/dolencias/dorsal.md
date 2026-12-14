@@ -1,5 +1,6 @@
 ---
 nombre: "Dolor dorsal"
+revisado: 2026-12-14
 title: Dolor dorsal (espalda media) en Palma | PROB
 description: "Dolor en la parte media de la espalda: causas, cuándo consultar y tratamiento con médica rehabilitadora y fisioterapia en Palma. Consulta {{P:consulta}}."
 path: /patologias/dolor-dorsal/

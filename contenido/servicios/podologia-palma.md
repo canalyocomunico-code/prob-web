@@ -1,5 +1,6 @@
 ---
 nombre: "Podología"
+revisado: 2026-12-14
 title: Podología en Palma · Pie, pisada y plantillas | PROB
 description: "Podología en Palma dentro de un centro de rehabilitación: valoración del pie y de la pisada, plantillas, dolor de pie y tobillo y cuidado de uñas y piel, en coordinación con la médica rehabilitadora."
 path: /podologia-palma/

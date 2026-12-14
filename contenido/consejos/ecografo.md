@@ -1,5 +1,6 @@
 ---
 nombre: "Lo que ve el ecógrafo"
+revisado: 2026-12-14
 title: "Lo que ve el ecógrafo: un tendón por dentro | PROB"
 description: "Qué se ve en una ecografía musculoesquelética: el hueso, el tendón y cómo se mueven en tiempo real. Sin radiación y en la misma consulta. Explicado por la Dra. Mariana Pacheco."
 path: /consejos/que-ve-el-ecografo/

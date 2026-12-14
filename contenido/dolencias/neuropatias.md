@@ -1,5 +1,6 @@
 ---
 nombre: "Neuropatías"
+revisado: 2026-12-14
 title: "Neuropatías: valoración y rehabilitación en Palma | PROB"
 description: Hormigueo, pérdida de sensibilidad o de fuerza por lesión de los nervios. Valoración por médica rehabilitadora y fisioterapia en Palma. Consulta {{P:consulta}}.
 path: /patologias/neuropatias/

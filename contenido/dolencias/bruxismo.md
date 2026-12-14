@@ -1,5 +1,6 @@
 ---
 nombre: "Bruxismo y alteraciones de la mandíbula (ATM)"
+revisado: 2026-12-14
 title: Bruxismo y dolor de mandíbula (ATM) en Palma | PROB
 description: "Bruxismo y alteraciones temporomandibulares en Palma: valoración funcional por médica rehabilitadora. Consulta {{P:consulta}}."
 path: /patologias/bruxismo-atm/
